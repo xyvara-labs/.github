@@ -27,7 +27,7 @@ interactive experiences that feel premium from the first click.
 | **MindReader X** | A mind-reading guessing game with 279 characters | [xyvara.github.io/mini-akinator-game](https://xyvara.github.io/mini-akinator-game/) |
 | **Chaos Snake** | A chaos-mode take on the classic snake game | [chaos-snake.vercel.app](https://chaos-snake.vercel.app) |
 | **QR Studio** | Generate and style QR codes in seconds | [xyvara-qr.vercel.app](https://xyvara-qr.vercel.app) |
-| **Xyvara Labs Website** | Our home on the web — brand, products, and story | [xyvara-labs.vercel.app](https://xyvara-labs.vercel.app) |
+| **Xyvara Labs Website** | Our home on the web — brand, products, and story | [xyvaralabs.cv](https://xyvaralabs.cv) |
 
 ## Open source
 
