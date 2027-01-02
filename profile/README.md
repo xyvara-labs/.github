@@ -25,7 +25,6 @@ interactive experiences that feel premium from the first click.
 | **UNDERTEXT** | See what your agent reads — hidden prompt-injection scanner | [undertext-seven.vercel.app](https://undertext-seven.vercel.app) |
 | **MCP Config Audit** | Instant security grade for MCP configs, in the browser | [mcp-config-audit.vercel.app](https://mcp-config-audit.vercel.app) |
 | **MindReader X** | A mind-reading guessing game with 279 characters | [xyvara.github.io/mini-akinator-game](https://xyvara.github.io/mini-akinator-game/) |
-| **Chaos Snake** | A chaos-mode take on the classic snake game | [chaos-snake.vercel.app](https://chaos-snake.vercel.app) |
 | **QR Studio** | Generate and style QR codes in seconds | [xyvara-qr.vercel.app](https://xyvara-qr.vercel.app) |
 | **Xyvara Labs Website** | Our home on the web — brand, products, and story | [xyvaralabs.cv](https://xyvaralabs.cv) |
 
